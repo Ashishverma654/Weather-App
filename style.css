@@ -1,0 +1,190 @@
+
+
+* {
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url("images/bg.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    position: relative;
+    width: 400px;
+    height: 100px;
+    background: rgba(255, 255, 255, .1);
+    backdrop-filter: blur(30px);
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    padding: 24px;
+    color: #fff;
+    transition: height .6s ease;
+    overflow: hidden;
+}
+
+.search-box {
+    position: relative;
+    width: 100%;
+    height: 55px;
+    background: rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+    padding-left: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.search-box i {
+    font-size: 24px;
+    color: #fff;
+}
+
+.search-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding: 0 45px 0 10px;
+}
+
+.search-box input::placeholder {
+    color: #fff;
+    text-transform: capitalize;
+}
+
+.search-box button {
+    position: absolute;
+    right: 0;
+    width: 45px;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.search-box button:hover {
+    transform: scale(1.1);
+}
+
+.weather-box {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.weather-box img {
+    width: 60%;
+}
+
+.weather-box .temperature {
+    position: relative;
+    font-size: 72px;
+    line-height: 1;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.weather-box .description {
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+}
+
+.weather-box .temperature span {
+    font-size: 24px;
+    vertical-align: top;
+    margin-left: 4px;
+}
+
+.weather-details {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 20px;
+}
+
+.weather-details .humidity,
+.weather-details .wind {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.weather-details i {
+    font-size: 32px;
+}
+
+.weather-details span {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.weather-details p {
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.not-found {
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+    scale: 0;
+    opacity: 0;
+    display: none;
+}
+
+.not-found.active {
+    display: block;
+    scale: 1;
+    opacity: 1;
+}
+
+.not-found img {
+    width: 70%;
+}
+
+.not-found p {
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+.weather-box, .weather-details {
+    scale: 0;
+    opacity: 0;
+    display: none;
+}
+
+.weather-box.active, .weather-details.active {
+    display: flex;
+    scale: 1;
+    opacity: 1;
+}
+
+.weather-box.active {
+    display: block;
+}
