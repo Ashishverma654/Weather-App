@@ -60,11 +60,6 @@ Includes support for both button-click and "Enter" key press triggers for search
    - Replace the `APIKey` variable with your unique key.
 4. **Run the App**:
    - Simply open `index.html` in any modern web browser.
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ---
 
 *Designed with ❤️ for a cleaner web experience.*
